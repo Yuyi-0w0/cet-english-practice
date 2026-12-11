@@ -1860,7 +1860,7 @@ body[data-view="exam"] .wrap { max-width: 860px; }
       <div class="set-row">
         <label>API Key</label>
         <input type="password" id="set-key" placeholder="填写你自己的 API Key" spellcheck="false" autocomplete="off">
-        <div class="note" style="margin-top:6px">DeepSeek 功能需要你自己的 API Key。保存后，Key 保存在当前浏览器中。内置词库和学习进度可直接使用。</div>
+        <div class="note" style="margin-top:6px">DeepSeek 功能需要你自己的 API Key。要使用词典的 AI 释义，请同时勾选上方的启用选项。保存后的 Key 只保存在当前浏览器中。</div>
       </div>
       <div class="set-row">
         <label>朗读嗓音（🔈 按钮与听力热身）</label>
@@ -1877,7 +1877,7 @@ body[data-view="exam"] .wrap { max-width: 860px; }
           <input type="file" id="inp-import-file" accept=".json,application/json" style="display:none">
         </div>
       </div>
-      <div class="note" id="set-note">本升级版与原版「词与句」共用同一份 AI 配置、生词本与弱点账本，无缝继承你之前的全部数据。</div>
+      <div class="note" id="set-note">线上版的学习进度保存在当前浏览器。要迁移旧进度，请从原版导出 JSON，再在这里导入。API 设置需要在此页重新填写。</div>
       <div style="display:flex; gap:10px; margin-top:18px; align-items:center; flex-wrap:wrap">
         <button class="btn btn-primary" id="btn-save-settings">保存</button>
         <button class="btn btn-ghost" id="btn-test-settings">测试连接</button>
